@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: insurance_raw
+    database: insurance_claims
+    schema: insurance_claims
+    tables:
+      - name: raw_insurance_claims
+        description: "Raw insurance claims data loaded from CSV"
+        columns:
+          - name: policy_number
+            description: "Unique policy identifier"
+          - name: incident_date
+            description: "Date when incident occurred"
+          - name: fraud_reported
+            description: "Whether claim was fraudulent Y/N"

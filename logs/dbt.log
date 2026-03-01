@@ -1,0 +1,40 @@
+[0m14:44:42.626224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190C524FDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190C4D3A7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190C50A9050>]}
+
+
+============================== 14:44:42.641980 | b2d79399-a216-4be2-a9e3-5f401df50bde ==============================
+[0m14:44:42.641980 [info ] [MainThread]: Running with dbt=1.7.19
+[0m14:44:42.641980 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Linata04\\.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt init dbt_project', 'send_anonymous_usage_stats': 'True'}
+[0m14:44:42.645468 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse dict {'dir': WindowsPath('C:/Users/Linata04/.dbt')}
+[0m14:44:42.645468 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m14:44:42.645468 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m14:44:42.653768 [debug] [MainThread]: Command `dbt init` succeeded at 14:44:42.645468 after 0.20 seconds
+[0m14:44:42.653768 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190BE509290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190C5241750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190C5243510>]}
+[0m14:44:42.653768 [debug] [MainThread]: Flushing usage events
+[0m14:45:23.445582 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFE554D6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFE558F510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFE558E850>]}
+
+
+============================== 14:45:23.452504 | af78f479-2afc-4fe0-a65d-d283900a8726 ==============================
+[0m14:45:23.452504 [info ] [MainThread]: Running with dbt=1.7.19
+[0m14:45:23.452504 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Linata04\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt init dbt_project', 'send_anonymous_usage_stats': 'True'}
+[0m14:45:23.457328 [debug] [MainThread]: Starter project path: c:\Users\Linata04\Desktop\Opportunities\OverLeaf\Study\Insurance Project\.venv\Lib\site-packages\dbt\include\starter_project
+[0m14:45:23.646399 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:45:23.663681 [info ] [MainThread]: Setting up your profile.
+[0m14:45:41.680101 [info ] [MainThread]: Profile dbt_project written to C:\Users\Linata04\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m14:45:41.684123 [debug] [MainThread]: Command `dbt init` succeeded at 14:45:41.682111 after 18.34 seconds
+[0m14:45:41.685636 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFDE839290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFE439D7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFDE6A3C10>]}
+[0m14:45:41.686864 [debug] [MainThread]: Flushing usage events
