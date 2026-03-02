@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_insurance_claims
+    description: "Cleaned and standardized insurance claims data"
+    columns:
+      - name: policy_number
+        description: "Unique policy identifier"
+        tests:
+          - not_null
+      - name: fraud_reported
+        description: "Whether claim was fraudulent"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Y', 'N']
+      - name: total_claim_amount
+        description: "Total claim amount"
+        tests:
+          - not_null
+      - name: incident_date
+        description: "Date of incident"
+        tests:
+          - not_null
+      - name: incident_severity
+        description: "Severity of incident"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Trivial Damage', 'Minor Damage', 'Major Damage', 'Total Loss']
